@@ -1,0 +1,5 @@
+# Rule definitions, tests and the intentionally vulnerable samples contain the patterns they detect.
+sapscan.py
+tests/
+examples/
+__pycache__/

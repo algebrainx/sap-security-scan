@@ -1,0 +1,14 @@
+_schema-version: "3.1"
+ID: demo-bookshop
+modules:
+  - name: demo-bookshop-srv
+    type: nodejs
+    path: gen/srv
+    properties:
+      NODE_ENV: development
+      NODE_TLS_REJECT_UNAUTHORIZED: 0
+  - name: demo-bookshop-db-deployer
+    type: hdb
+    path: gen/db
+    parameters:
+      no-route: false

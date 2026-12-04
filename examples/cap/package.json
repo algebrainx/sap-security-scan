@@ -1,0 +1,10 @@
+{
+  "name": "demo-bookshop",
+  "description": "Synthetic, intentionally vulnerable sample for sapscan",
+  "cds": {
+    "requires": {
+      "auth": { "kind": "mocked" },
+      "db": { "kind": "sqlite" }
+    }
+  }
+}
